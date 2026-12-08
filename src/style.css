@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+body{margin:0;background:#090914;color:#fff;font-family:Arial,sans-serif}
+header{height:68px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #242238;position:sticky;top:0;background:#090914;z-index:5}
+.brand{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:900;letter-spacing:1px}
+.logo{background:linear-gradient(135deg,#a855f7,#22d3ee);padding:7px 12px;border-radius:10px}
+.purple{color:#b47aff}
+.profile{background:#211a36;border:1px solid #46316a;border-radius:50%;width:40px;height:40px;color:white;font-size:18px}
+main{padding:20px;max-width:650px;margin:auto}
+.welcome{padding:16px 0 24px}
+.eyebrow,.tag{font-size:10px;letter-spacing:2px;color:#b47aff;font-weight:bold}
+h1{font-size:34px;margin:12px 0}
+h1 span{color:#b47aff}
+.welcome>p:not(.eyebrow),.section-title p{color:#9995ae;font-size:13px}
+.stats{display:flex;justify-content:space-between;margin-top:25px;gap:10px}
+.stats div{background:#171527;border:1px solid #302747;border-radius:13px;padding:13px;flex:1;font-size:15px}
+.stats b{margin-left:4px}
+.stats small{display:block;color:#a49bb9;margin-top:7px;font-size:11px}
+.featured{background:linear-gradient(120deg,#29134c,#111a36);border:1px solid #62408c;border-radius:20px;padding:20px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.featured h2{font-size:24px;margin:12px 0}
+.featured p{font-size:12px;color:#c4b8d7;max-width:220px;line-height:1.6}
+.trophy{font-size:65px;filter:drop-shadow(0 0 15px #a855f7)}
+.play{background:linear-gradient(90deg,#9333ea,#6d4aff);color:white;border:0;border-radius:9px;padding:12px 18px;font-weight:bold;margin-top:8px}
+.games-section{margin-top:30px}
+.section-title{display:flex;justify-content:space-between;align-items:center}
+.section-title h2{font-size:21px;margin:0}
+.section-title p{margin:7px 0 17px}
+.section-title>span{font-size:10px;color:#b47aff}
+.game-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.game-card{background:#151426;border:1px solid #302746;border-radius:15px;padding:15px;text-align:left;color:white;display:flex;flex-direction:column;min-height:145px}
+.game-card:active{border-color:#a855f7}
+.game-icon{font-size:29px;margin-bottom:12px}
+.game-name{font-size:14px;font-weight:bold}
+.game-desc{font-size:10px;color:#a49bb9;margin-top:6px}
+.game-type{font-size:9px;color:#c084fc;margin-top:12px;letter-spacing:1px}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#111020;border-top:1px solid #302746;display:flex;justify-content:space-around;padding:12px 5px calc(12px + env(safe-area-inset-bottom));z-index:5}
+.bottom-nav a{color:#9690aa;text-align:center;font-size:19px;flex:1}
+.bottom-nav small{display:block;font-size:10px;margin-top:5px}
+.bottom-nav .active{color:#bd83ff}
+body{padding-bottom:85px}
