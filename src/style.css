@@ -37,3 +37,31 @@ h1 span{color:#b47aff}
 .bottom-nav small{display:block;font-size:10px;margin-top:5px}
 .bottom-nav .active{color:#bd83ff}
 body{padding-bottom:85px}
+
+@keyframes iconFloat {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-4px) scale(1.08); }
+}
+.game-icon {
+  display: inline-block;
+  animation: iconFloat 2.4s ease-in-out infinite;
+  filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.5));
+}
+.game-card:active {
+  transform: scale(0.96);
+  border-color: #a855f7 !important;
+}
+
+@keyframes iconFloat {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-4px) scale(1.08); }
+}
+.game-icon {
+  display: inline-block;
+  animation: iconFloat 2.4s ease-in-out infinite;
+  filter: drop-shadow(0 0 8px rgba(168, 85, 247, 0.5));
+}
+.game-card:active {
+  transform: scale(0.96);
+  border-color: #a855f7 !important;
+}
