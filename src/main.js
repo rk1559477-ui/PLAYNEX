@@ -20,7 +20,7 @@ let soundOn = true;
 let activeTab = 'Home';
 
 
-const DB_URL = "https://firebasedatabase.app";
+const DB_URL = "https://playnex-dd065-default-rtdb.asia-southeast1.firebasedatabase.app";
 async function syncFromCloud() {
   try {
     const res = await fetch(DB_URL + "/playnex.json");
