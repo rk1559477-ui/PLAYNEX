@@ -36,7 +36,7 @@ async function syncFromCloud() {
 function checkAdminRoute() {
   if (window.location.hash === "#/admin" || window.location.search.includes("admin")) {
     const pin = prompt("Enter Admin PIN:");
-    if (pin === "1234") {
+    if (pin === "9988") {
       activeTab = "Admin";
       renderApp();
     } else {
