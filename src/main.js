@@ -32,6 +32,23 @@ async function syncFromCloud() {
       localStorage.setItem("pn_categories", JSON.stringify(categories));
       localStorage.setItem("pn_links", JSON.stringify(customLinks));
       renderApp();
+
+function checkAdminRoute() {
+  if (window.location.hash === "#/admin" || window.location.search.includes("admin")) {
+    const pin = prompt("Enter Admin PIN:");
+    if (pin === "1234") {
+      activeTab = "Admin";
+      renderApp();
+    } else {
+      window.location.hash = "";
+      activeTab = "Home";
+      renderApp();
+    }
+  }
+}
+window.addEventListener("hashchange", checkAdminRoute);
+checkAdminRoute();
+
     }
   } catch (e) {}
 }
@@ -269,10 +286,7 @@ function renderProfileTab() {
     </main>
     ${getNav('Profile')}
   `;
-  let taps = 0; document.querySelector(".brand").onclick = () => { if (++taps >= 5) { taps = 0;
-    const pin = prompt('Enter Admin PIN (1234):');
-    if (pin === '1234') { activeTab = 'Admin'; renderApp(); }
-    else if (pin !== null) alert('Wrong PIN!'); } };
+  
   document.getElementById('reset-stats').onclick = () => { coins = 0; streak = 0; wins = 0; speak('Reset done'); renderApp(); };
   bindGlobalEvents();
 }
@@ -318,7 +332,7 @@ function renderAdminPanel() {
       </div>
     </main>
   `;
-  document.getElementById('exit-admin').onclick = () => { activeTab = 'Home'; renderApp(); };
+  document.getElementById('exit-admin').onclick = () => { window.location.hash = ""; activeTab = 'Home'; renderApp(); };
   document.getElementById('adm-add-btn').onclick = () => {
     const name = document.getElementById('adm-new-game').value.trim();
     if (!name) return;
