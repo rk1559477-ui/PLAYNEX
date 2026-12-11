@@ -4,7 +4,7 @@ const defaultCategories = [
   { id: 'Brain Quiz', icon: '🧠', desc: 'Quiz Topics', tag: 'QUIZ', subs: ['Science Quiz', 'India GK', 'Space & Universe', 'World History', 'Sports Trivia', 'Tech & Coding', 'Geography', 'Movies & Fun'] },
   { id: 'Quick Math', icon: '⚡', desc: 'Math Modes', tag: 'BRAIN', subs: ['Addition Rush', 'Subtraction Pro', 'Multiplication', 'Division Master', 'Square Numbers', 'Missing Number', 'True or False', 'Mixed Algebra'] },
   { id: 'Tic Tac Toe', icon: '❌', desc: 'Battle Modes', tag: 'BOARD', subs: ['Classic 2 Player', 'Vs Smart Bot', 'Speed Blitz', 'Neon Arena', 'Pro Championship', 'Reverse Mode', 'Practice Match', 'Grand Finale'] },
-  { id: 'Memory Match', icon: '🧩', desc: 'Card Themes', tag: 'PUZZLE', subs: ['Space Icons', 'Wild Animals', 'Tasty Fruits', 'Sports Gear', 'Gemstones', 'Weather Symbols', 'Cyber Tech', 'Ocean Life'] },
+  { id: 'Memory Match', icon: '🧩', desc: 'Card Themes', tag: 'PUZZLE', subs: ['Block Blast', 'Space Icons', 'Wild Animals', 'Tasty Fruits', 'Sports Gear', 'Gemstones', 'Weather Symbols', 'Cyber Tech', 'Ocean Life'] },
   { id: 'Reaction Rush', icon: '🎯', desc: 'Reflex Tests', tag: 'ARCADE', subs: ['Classic Green', 'Neon Flash', 'Turbo Reflex', 'Night Vision', 'Pro Gamer Test', 'Laser Focus', 'Hyper Speed', 'Ultra Instinct'] },
   { id: 'Word Puzzle', icon: '🔤', desc: 'Word Packs', tag: 'PUZZLE', subs: ['Gaming Words', 'Planets & Space', 'Animals Pack', 'Countries', 'Tech Gadgets', 'Sports Words', 'Nature Pack', 'Superheroes'] },
   { id: 'Daily Challenge', icon: '🏆', desc: 'Daily Quests', tag: 'CHALLENGE', subs: ['Daily Free Gift', 'Morning Spin', 'Coin Booster', 'Streak Saver', 'Lucky Chest', 'VIP Bonus', 'Weekend Drop', 'Mega Jackpot'] }
@@ -12,6 +12,7 @@ const defaultCategories = [
 
 let categories = JSON.parse(localStorage.getItem('pn_categories')) || defaultCategories;
 let customLinks = JSON.parse(localStorage.getItem('pn_links')) || {};
+customLinks['Block Blast'] = '/PLAYNEX/games/block-blast/index.html';
 let winReward = Number(localStorage.getItem('pn_reward')) || 10;
 let coins = Number(localStorage.getItem('pn_coins')) || 0;
 let streak = Number(localStorage.getItem('pn_streak')) || 0;

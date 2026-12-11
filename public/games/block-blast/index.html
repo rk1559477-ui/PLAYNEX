@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#1d4fd8" />
+  <title>Block Blast Adventure Master</title>
+  <script type="module" crossorigin src="/PLAYNEX/games/block-blast/assets/index-DTp-v1Mp.js"></script>
+  <link rel="stylesheet" crossorigin href="/PLAYNEX/games/block-blast/assets/index-y0ScZosM.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- HOME -->
+    <section id="screen-home" class="screen active">
+      <header class="topbar">
+        <div class="chip"><i class="coin"></i><span data-coins>0</span></div>
+        <div class="spacer"></div>
+        <button id="exit-btn" class="btn small ghost" data-action="exit" hidden>Exit</button>
+        <button class="icon-btn" data-action="settings" aria-label="Settings" data-icon="gear"></button>
+      </header>
+      <div class="logo">
+        <div class="logo-blocks" aria-hidden="true">
+          <i class="pc c-orange"></i><i class="pc c-cyan"></i><i class="pc c-purple"></i><i class="pc c-green"></i><i class="pc c-yellow"></i><i class="pc c-red"></i>
+        </div>
+        <h1>BLOCK BLAST<small>ADVENTURE MASTER</small></h1>
+      </div>
+      <nav class="menu">
+        <button class="menu-btn adventure" data-action="adventure">
+          <span class="mb-title">Adventure</span>
+          <span class="mb-sub" id="home-adv-sub">Level 1 · 0%</span>
+          <span class="mb-bar"><i id="home-adv-bar"></i></span>
+        </button>
+        <button class="menu-btn classic" data-action="classic">
+          <span class="mb-title">Classic</span>
+          <span class="mb-sub" id="home-best">Best: 0</span>
+        </button>
+        <button class="menu-btn more" data-action="more">
+          <span class="mb-title">More Games</span>
+          <span class="mb-sub">Coming soon</span>
+        </button>
+      </nav>
+    </section>
+
+    <!-- ADVENTURE MAP -->
+    <section id="screen-map" class="screen">
+      <header class="topbar">
+        <button class="icon-btn" data-action="to-home" aria-label="Back" data-icon="back"></button>
+        <h2 class="bar-title">Adventure</h2>
+        <div class="spacer"></div>
+        <div class="chip"><i class="coin"></i><span data-coins>0</span></div>
+        <button class="icon-btn" data-action="settings" aria-label="Settings" data-icon="gear"></button>
+      </header>
+      <div class="map-progress"><span id="map-percent">0% complete</span><span class="mb-bar"><i id="map-bar"></i></span></div>
+      <div id="map-scroll" class="map-scroll"></div>
+    </section>
+
+    <!-- GAME -->
+    <section id="screen-game" class="screen" data-mode="classic">
+      <header class="topbar">
+        <button class="icon-btn" data-action="game-home" aria-label="Home" data-icon="home"></button>
+        <button class="icon-btn" data-action="restart" aria-label="Restart" data-icon="restart"></button>
+        <button class="icon-btn" data-action="pause" aria-label="Pause" data-icon="pause"></button>
+        <div class="hud-title" id="hud-title">Classic</div>
+        <div class="chip"><i class="coin"></i><span data-coins>0</span></div>
+        <button class="icon-btn" data-action="settings" aria-label="Settings" data-icon="gear"></button>
+      </header>
+      <div class="hud-cards">
+        <div class="card score"><label>SCORE</label><b id="hud-score">0</b></div>
+        <div class="card" id="hud-card2"></div>
+      </div>
+      <div class="board-wrap"><div id="board" class="board" aria-label="Game board"></div></div>
+      <div id="tray" class="tray" aria-label="Available blocks"></div>
+    </section>
+
+    <!-- MORE GAMES -->
+    <section id="screen-more" class="screen">
+      <header class="topbar">
+        <button class="icon-btn" data-action="to-home" aria-label="Back" data-icon="back"></button>
+        <h2 class="bar-title">More Games</h2>
+      </header>
+      <div class="more-grid">
+        <p class="muted center">PLAYNEX games will appear here. This is a placeholder area.</p>
+        <div class="gamecard"><i class="pc c-cyan"></i><b>Coming Soon</b><span>New PLAYNEX game</span></div>
+        <div class="gamecard"><i class="pc c-purple"></i><b>Coming Soon</b><span>New PLAYNEX game</span></div>
+        <div class="gamecard"><i class="pc c-green"></i><b>Coming Soon</b><span>New PLAYNEX game</span></div>
+        <div class="gamecard"><i class="pc c-orange"></i><b>Coming Soon</b><span>New PLAYNEX game</span></div>
+      </div>
+    </section>
+
+    <!-- Banner placeholder (only shown on menu screens, never during gameplay) -->
+    <div id="ad-slot" class="ad-slot" hidden></div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="fx" aria-hidden="true"></div>
+
+</body>
+</html>
